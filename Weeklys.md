@@ -36,7 +36,7 @@
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
   - *What did you do last week?* I set and determined the module of each requirement and the conditions for it to happen.
-  - *What are you going to do this week?* I will start the delivery 1.
+  - *What are you going to do this week?* I will try to finish the requirements of the app.
   - *Are there any obstacles in the way?* No significant obstacles encountered so far.
 
 - **Jacobo Rodriguez:**
@@ -60,7 +60,7 @@
   - Maintain effective communication channels.
 
 - *What should we start doing (process improvements)?*
-  - We should learn about the tools that we are going to use.
+  - We must divide our time better to have a better development performance.
 
 - *What should we stop doing (process problems and bottlenecks)?*
   - Avoid procrastination in completing assigned tasks.
@@ -68,8 +68,8 @@
 ## Week 3:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* I started the delivery 1.
-  - *What are you going to do this week?* I will continue with the delivery 1.
+  - *What did you do last week?* I finish with the requierements excel.
+  - *What are you going to do this week?* I will start with the delivery 1.
   - *Are there any obstacles in the way?* No significant obstacles encountered so far.
 
 - **Jacobo Rodriguez:**
@@ -78,13 +78,13 @@
   - *Are there any obstacles in the way?* No obstacles to report at this time.
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* I collaborated with the delivery 1 and also started with the first views for the pages.
+  - *What did you do last week?* I started with the first views for the pages.
   - *What are you going to do this week?* I will try to find any bugs for the project's support.
   - *Are there any obstacles in the way?* No significant obstacles encountered so far.
 
 - **Jeronimo Velasquez:**
   - *What did you do last week?* I understood how Git works and understood the main characteristics of Django.
-  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki.
+  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki, also helps with the delivery 1.
   - *Are there any obstacles in the way?* No obstacles to report at this time.
 
 ### Retrospective Report:
