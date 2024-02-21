@@ -113,7 +113,7 @@ Overall weight, taking into account the previous requirement and the fact that o
 
 The web application must be scalable to support a minimum of 5,000 user accounts with
 
-## **3.5. Logical database requirements
+## **3.5 Logical database requirements:**
 
 a) Types of information used by various functions: 
 
@@ -202,3 +202,6 @@ Exercise routines and nutritional data may be stored for a predetermined period 
 Physical therapy exercises and progress tracking records should be retained for reference during ongoing rehabilitation and progress monitoring. 
 
 4. Regular backups should be performed to prevent data loss and ensure continuity of service.  
+
+## **4.0 Video**
+- **LINK:** https://youtu.be/dwqVAk32trg
