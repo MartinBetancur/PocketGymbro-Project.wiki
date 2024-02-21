@@ -205,3 +205,6 @@ Physical therapy exercises and progress tracking records should be retained for 
 
 ## **4.0 Video**
 - **LINK:** https://youtu.be/dwqVAk32trg
+
+## **5.0 Project management: **
+- **LINK:** https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
