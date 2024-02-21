@@ -48,7 +48,7 @@ Pocket GymBro should prioritize simplicity and ease of use not only in terms of 
 - Considering user safety, we must implement age limitations to prevent children from potentially harming themselves by following the workout routines provided on our website. 
 
 ## 3.2. Functions:
-- Link:
+- Link: https://docs.google.com/spreadsheets/d/1Pjbg-3D_Xx9oo46Vma0VaUsDW8V8OGgOQug0zXFEUDQ/edit?usp=sharing
 ## 3.3. Usability requirements:
 
 - **Effectiveness:** 
