@@ -1,4 +1,4 @@
-
+# Delivery 1
 ## Week 1:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
@@ -97,3 +97,6 @@
 
 - *What should we stop doing (process problems and bottlenecks)?*
   - Avoid procrastination in completing assigned tasks.
+
+
+# Delivery 2
