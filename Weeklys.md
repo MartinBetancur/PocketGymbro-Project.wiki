@@ -104,131 +104,133 @@
 ## Week 4:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* I finish with the requierements excel.
-  - *What are you going to do this week?* I will start with the delivery 1.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* finish delivery 1.
+  - *What are you going to do this week?* I will see options for page design .
+  - *Are there any obstacles in the way?* .
 
 - **Jacobo Rodriguez:**
-  - *What did you do last week?* I was checking how Azure works.
-  - *What are you going to do this week?* I will help with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* finish delivery 1.
+  - *What are you going to do this week?* Implement a base for django models.
+  - *Are there any obstacles in the way?* .
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* I started with the first views for the pages.
-  - *What are you going to do this week?* I will try to find any bugs for the project's support.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* finish delivery 1.
+  - *What are you going to do this week?* Together with Daniel I will see the options for the design.
+  - *Are there any obstacles in the way?* .
 
 - **Jeronimo Velasquez:**
-  - *What did you do last week?* I understood how Git works and understood the main characteristics of Django.
-  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki, also helps with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* finish delivery.
+  - *What are you going to do this week?* I will continue to see how both git and django work.
+  - *Are there any obstacles in the way?* .
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - Maintain effective communication channels.
+  - .
 
 - *What should we start doing (process improvements)?*
-  - We should start using git to upload the web files.
+  - .
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - Avoid procrastination in completing assigned tasks.
+  - .
 
 ## Week 5:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* I finish with the requierements excel.
-  - *What are you going to do this week?* I will start with the delivery 1.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* I looked some designs for the web site.
+  - *What are you going to do this week?* workshop 2.
+  - *Are there any obstacles in the way?* .
 
 - **Jacobo Rodriguez:**
-  - *What did you do last week?* I was checking how Azure works.
-  - *What are you going to do this week?* I will help with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* Implemented the base models in django .
+  - *What are you going to do this week?* workshop 2.
+  - *Are there any obstacles in the way?* .
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* I started with the first views for the pages.
-  - *What are you going to do this week?* I will try to find any bugs for the project's support.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* Started the first pages of the project.
+  - *What are you going to do this week?* workshop 2.
+  - *Are there any obstacles in the way?* .
 
 - **Jeronimo Velasquez:**
-  - *What did you do last week?* I understood how Git works and understood the main characteristics of Django.
-  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki, also helps with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* Searched information and courses to help us the development.
+  - *What are you going to do this week?* workshop 2.
+  - *Are there any obstacles in the way?* .
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - Maintain effective communication channels.
+  - .
 
 - *What should we start doing (process improvements)?*
-  - We should start using git to upload the web files.
+  - .
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - Avoid procrastination in completing assigned tasks.
+  - .
 
 ## Week 6:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* I finish with the requierements excel.
-  - *What are you going to do this week?* I will start with the delivery 1.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* workshop 2.
+  - *What are you going to do this week?* Helps with the front development.
+  - *Are there any obstacles in the way?* .
 
 - **Jacobo Rodriguez:**
-  - *What did you do last week?* I was checking how Azure works.
-  - *What are you going to do this week?* I will help with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* workshop 2.
+  - *What are you going to do this week?* Manage the the SQL models, and fix it to the delivery 2.
+  - *Are there any obstacles in the way?* .
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* I started with the first views for the pages.
-  - *What are you going to do this week?* I will try to find any bugs for the project's support.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* workshop 2.
+  - *What are you going to do this week?* Continue working on the first views of the page.
+  - *Are there any obstacles in the way?* .
 
 - **Jeronimo Velasquez:**
-  - *What did you do last week?* I understood how Git works and understood the main characteristics of Django.
-  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki, also helps with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* workshop 2, and following that, looking how apply it into the project.
+  - *What are you going to do this week?* Work alongside everyone trying to help when solving problems and managing the backend for proper functioning.
+  - *Are there any obstacles in the way?* .
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - Maintain effective communication channels.
+  - .
 
 - *What should we start doing (process improvements)?*
-  - We should start using git to upload the web files.
+  - .
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - Avoid procrastination in completing assigned tasks.
+  - .
 
 ## Week 7:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* I finish with the requierements excel.
-  - *What are you going to do this week?* I will start with the delivery 1.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* Help correct the view designs and also suggest changes.
+  - *What are you going to do this week?* Start seeing how to link the openAI API to the project.
+  - *Are there any obstacles in the way?* .
 
 - **Jacobo Rodriguez:**
-  - *What did you do last week?* I was checking how Azure works.
-  - *What are you going to do this week?* I will help with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* finish the models for delivery 2, as well as the diagrams.
+  - *What are you going to do this week?* See that the app models are related to the final ones and make corrections.
+  - *Are there any obstacles in the way?* .
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* I started with the first views for the pages.
-  - *What are you going to do this week?* I will try to find any bugs for the project's support.
-  - *Are there any obstacles in the way?* No significant obstacles encountered so far.
+  - *What did you do last week?* Finish with the first views of the page, both the login and the register.
+  - *What are you going to do this week?* Continue moving forward with the next page views.
+  - *Are there any obstacles in the way?* .
 
 - **Jeronimo Velasquez:**
-  - *What did you do last week?* I understood how Git works and understood the main characteristics of Django.
-  - *What are you going to do this week?* I will start with the wiki of the repository and upload the delivery 1 in the wiki, also helps with the delivery 1.
-  - *Are there any obstacles in the way?* No obstacles to report at this time.
+  - *What did you do last week?* Link the project views with the backend, and also allow the creation of new users.
+  - *What are you going to do this week?* After delivery 2, make corrections to the models on the page, because some are not related to the final model..
+  - *Are there any obstacles in the way?* .
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - Maintain effective communication channels.
+  - .
 
 - *What should we start doing (process improvements)?*
-  - We should start using git to upload the web files.
+  - .
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - Avoid procrastination in completing assigned tasks.
+  - .
+
+# Delivery 3
