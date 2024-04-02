@@ -18,5 +18,5 @@
 # 4. Video
 - Link: https://www.youtube.com/watch?v=nHThEBgUjAS
 
-## **5.0 Project management:**
+## 5. Project management
 - **LINK:** https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
