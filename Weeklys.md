@@ -233,4 +233,38 @@
 - *What should we stop doing (process problems and bottlenecks)?*
   - Avoid comunication.
 
+
 # Delivery 3
+
+## Week 8:
+**Weekly Meeting Report:**
+- **Daniel Jaramillo:**
+  - *What did you do last week?* .
+  - *What are you going to do this week?* .
+  - *Are there any obstacles in the way?* .
+
+- **Jacobo Rodriguez:**
+  - *What did you do last week?* .
+  - *What are you going to do this week?* .
+  - *Are there any obstacles in the way?* .
+
+- **Juanmartin Betancur:**
+  - *What did you do last week?* .
+  - *What are you going to do this week?* .
+  - *Are there any obstacles in the way?* .
+
+- **Jeronimo Velasquez:**
+  - *What did you do last week?* .
+  - *What are you going to do this week?* .
+  - *Are there any obstacles in the way?* .
+
+### Retrospective Report:
+**Retrospective Meeting Report:**
+- *What should we continue to do (best practices)?*
+  - .
+
+- *What should we start doing (process improvements)?*
+  - .
+
+- *What should we stop doing (process problems and bottlenecks)?*
+  - .
