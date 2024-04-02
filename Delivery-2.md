@@ -10,6 +10,9 @@
 ![WhatsApp Image 2024-03-20 at 9 00 26 AM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/466e7b67-811c-4c62-a60d-337ac2fc2b71)
 
 # 2. Mockups
+![Imagen de WhatsApp 2024-03-22 a las 13 06 38_52694ba5](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/60c698ef-4b9a-4c70-81a6-e4e28cfab73e)
+
+
 # 3. Repository
 - Link: https://github.com/MartinBetancur/PocketGymbro-Project
 # 4. Video
