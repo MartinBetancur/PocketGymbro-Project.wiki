@@ -10,7 +10,8 @@
 ## 1. Architecture & Data:
 
 ## 1.1. Deployment Diagram
- 
+ ![WhatsApp Image 2024-03-19 at 9 50 34 PM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/09bd0ff6-325b-4e4a-a8ce-48db6e70be4a)
+
 ## 1.2. Component Diagram
 ## 1.3. Data Model
 
@@ -18,7 +19,7 @@
 ## 3. Repository
 - Link: https://github.com/MartinBetancur/PocketGymbro-Project
 ## 4. Video
-- Link: https://github.com/MartinBetancur/PocketGymbro-Project
+- Link: https://www.youtube.com/watch?v=nHThEBgUjAS
 
 ## **5.0 Project management:**
 - **LINK:** https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
