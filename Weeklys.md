@@ -106,131 +106,131 @@
 - **Daniel Jaramillo:**
   - *What did you do last week?* finish delivery 1.
   - *What are you going to do this week?* I will see options for page design .
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Jacobo Rodriguez:**
   - *What did you do last week?* finish delivery 1.
   - *What are you going to do this week?* Implement a base for django models.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Juanmartin Betancur:**
   - *What did you do last week?* finish delivery 1.
   - *What are you going to do this week?* Together with Daniel I will see the options for the design.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Jeronimo Velasquez:**
   - *What did you do last week?* finish delivery.
   - *What are you going to do this week?* I will continue to see how both git and django work.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Divide the project into the parts that we are best at.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Increase clarity in the team.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Leave everything for last.
 
 ## Week 5:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
   - *What did you do last week?* I looked some designs for the web site.
   - *What are you going to do this week?* workshop 2.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* Bugs.
 
 - **Jacobo Rodriguez:**
   - *What did you do last week?* Implemented the base models in django .
   - *What are you going to do this week?* workshop 2.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* Bugs.
 
 - **Juanmartin Betancur:**
   - *What did you do last week?* Started the first pages of the project.
   - *What are you going to do this week?* workshop 2.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* Bugs.
 
 - **Jeronimo Velasquez:**
   - *What did you do last week?* Searched information and courses to help us the development.
   - *What are you going to do this week?* workshop 2.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* Bugs.
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Keep helping each other.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Avoid doing several tasks at the same time.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Leave everything for last.
 
 ## Week 6:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
   - *What did you do last week?* workshop 2.
   - *What are you going to do this week?* Helps with the front development.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Jacobo Rodriguez:**
   - *What did you do last week?* workshop 2.
   - *What are you going to do this week?* Manage the the SQL models, and fix it to the delivery 2.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Juanmartin Betancur:**
   - *What did you do last week?* workshop 2.
   - *What are you going to do this week?* Continue working on the first views of the page.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Jeronimo Velasquez:**
   - *What did you do last week?* workshop 2, and following that, looking how apply it into the project.
   - *What are you going to do this week?* Work alongside everyone trying to help when solving problems and managing the backend for proper functioning.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - The creativity.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Prioritize important work.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Leave everything for last.
 
 ## Week 7:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
   - *What did you do last week?* Help correct the view designs and also suggest changes.
   - *What are you going to do this week?* Start seeing how to link the openAI API to the project.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Jacobo Rodriguez:**
   - *What did you do last week?* finish the models for delivery 2, as well as the diagrams.
   - *What are you going to do this week?* See that the app models are related to the final ones and make corrections.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* No.
 
 - **Juanmartin Betancur:**
   - *What did you do last week?* Finish with the first views of the page, both the login and the register.
   - *What are you going to do this week?* Continue moving forward with the next page views.
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* See the changes of the views and models.
 
 - **Jeronimo Velasquez:**
   - *What did you do last week?* Link the project views with the backend, and also allow the creation of new users.
   - *What are you going to do this week?* After delivery 2, make corrections to the models on the page, because some are not related to the final model..
-  - *Are there any obstacles in the way?* .
+  - *Are there any obstacles in the way?* Because the previous models are already in the project, we have to change them and correct part of the views and the backend again..
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Work the way we worked this week.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Take advantage of moments of greatest productivity..
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Avoid comunication.
 
 # Delivery 3
