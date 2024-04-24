@@ -261,13 +261,13 @@
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Team Work.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Talking between us .
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Procastinate.
 ## Week 9:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
@@ -293,13 +293,13 @@
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Work actively.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Manage the time.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Avoid talk in the group.
 ## Week 10:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
@@ -325,13 +325,13 @@
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Stop avoiding the problems we encounter.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Establish work and development schedules, as well as better communication when working.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Avoid work.
 
 
 
@@ -367,10 +367,10 @@
 ### Retrospective Report:
 **Retrospective Meeting Report:**
 - *What should we continue to do (best practices)?*
-  - .
+  - Work as we work this week.
 
 - *What should we start doing (process improvements)?*
-  - .
+  - Talk with the teacher when we have doubts.
 
 - *What should we stop doing (process problems and bottlenecks)?*
-  - .
+  - Avoid when we must talk each other.
