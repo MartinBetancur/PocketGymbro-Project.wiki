@@ -239,24 +239,130 @@
 ## Week 8:
 **Weekly Meeting Report:**
 - **Daniel Jaramillo:**
-  - *What did you do last week?* .
-  - *What are you going to do this week?* .
-  - *Are there any obstacles in the way?* .
+  - *What did you do last week?* Start seeing how to link the openAI API to the project.
+  - *What are you going to do this week?* I dont have many time, but I am start working with the API to finally conect it.
+  - *Are there any obstacles in the way?* Time.
 
 - **Jacobo Rodriguez:**
-  - *What did you do last week?* .
-  - *What are you going to do this week?* .
-  - *Are there any obstacles in the way?* .
+  - *What did you do last week?* I made the corrections together with Jeronimo in the models that we had from the beginning in the app .
+  - *What are you going to do this week?* I'm going to work with JuanMartin on the design of the remaining views.
+  - *Are there any obstacles in the way?* No.
 
 - **Juanmartin Betancur:**
-  - *What did you do last week?* .
-  - *What are you going to do this week?* .
-  - *Are there any obstacles in the way?* .
+  - *What did you do last week?* I continued working on the views of the page, but since I have more tasks and projects, I haven't had enough time.
+  - *What are you going to do this week?* I will continue.
+  - *Are there any obstacles in the way?* Time.
 
 - **Jeronimo Velasquez:**
-  - *What did you do last week?* .
-  - *What are you going to do this week?* .
-  - *Are there any obstacles in the way?* .
+  - *What did you do last week?* I made the corrections together with Jacobo in the models that we had from the beginning in the app .
+  - *What are you going to do this week?* I will try to make a functional login.
+  - *Are there any obstacles in the way?* In the past i try it, and i cant do it.
+
+### Retrospective Report:
+**Retrospective Meeting Report:**
+- *What should we continue to do (best practices)?*
+  - .
+
+- *What should we start doing (process improvements)?*
+  - .
+
+- *What should we stop doing (process problems and bottlenecks)?*
+  - .
+## Week 9:
+**Weekly Meeting Report:**
+- **Daniel Jaramillo:**
+  - *What did you do last week?* I continued working on the connection between the API and our app, but I haven't had enough time.
+  - *What are you going to do this week?* I'll keep moving forward.
+  - *Are there any obstacles in the way?* Time.
+
+- **Jacobo Rodriguez:**
+  - *What did you do last week?* I tried to help JuanMartin with the frontend  .
+  - *What are you going to do this week?* I'm going to start correcting the diagrams for delivery 3.
+  - *Are there any obstacles in the way?* Time.
+
+- **Juanmartin Betancur:**
+  - *What did you do last week?* I kept pushing forward with the frontend as much as I could.
+  - *What are you going to do this week?* I will do the same, but i have less time than before.
+  - *Are there any obstacles in the way?* Time.
+
+- **Jeronimo Velasquez:**
+  - *What did you do last week?* I started with the login, but i had some at the moment to validate the session.
+  - *What are you going to do this week?* I will fix the problems, and fishis that part.
+  - *Are there any obstacles in the way?* No.
+
+### Retrospective Report:
+**Retrospective Meeting Report:**
+- *What should we continue to do (best practices)?*
+  - .
+
+- *What should we start doing (process improvements)?*
+  - .
+
+- *What should we stop doing (process problems and bottlenecks)?*
+  - .
+## Week 10:
+**Weekly Meeting Report:**
+- **Daniel Jaramillo:**
+  - *What did you do last week?* I continued moving forward with the process, but I encountered errors along the way and lacked time.
+  - *What are you going to do this week?* I will continue with the development to deliver it before the deadline for delivery 3 expires.
+  - *Are there any obstacles in the way?* Time.
+
+- **Jacobo Rodriguez:**
+  - *What did you do last week?* I advanced the corrections to the diagrams that need to be delivered in the submission..
+  - *What are you going to do this week?* try to finish.
+  - *Are there any obstacles in the way?* time.
+
+- **Juanmartin Betancur:**
+  - *What did you do last week?* I continued with the development of the views.
+  - *What are you going to do this week?* I'll try to keep developing everything I can..
+  - *Are there any obstacles in the way?* Time.
+
+- **Jeronimo Velasquez:**
+  - *What did you do last week?* I fix all the problems with the login and started with the CRUD, also i try to merge what i did with the frontend that is making Juanmartin.
+  - *What are you going to do this week?* I will finish the crud and start to work with the openAI API.
+  - *Are there any obstacles in the way?* I dont know how hard will be.
+
+### Retrospective Report:
+**Retrospective Meeting Report:**
+- *What should we continue to do (best practices)?*
+  - .
+
+- *What should we start doing (process improvements)?*
+  - .
+
+- *What should we stop doing (process problems and bottlenecks)?*
+  - .
+
+
+
+
+
+
+
+
+
+
+## Week 11:
+**Weekly Meeting Report:**
+- **Daniel Jaramillo:**
+  - *What did you do last week?* I combined what I did in the backend with what Jeronimo had been developing  .
+  - *What are you going to do this week?*  Finish the delivery 3.
+  - *Are there any obstacles in the way?* No.
+
+- **Jacobo Rodriguez:**
+  - *What did you do last week?* I made the corrections together with Jeronimo in the models that we had from the beginning in the app .
+  - *What are you going to do this week?* Finish the delivery 3.
+  - *Are there any obstacles in the way?* Time.
+
+- **Juanmartin Betancur:**
+  - *What did you do last week?* Almost finish another front views.
+  - *What are you going to do this week?* Merge the front with the backend.
+  - *Are there any obstacles in the way?* No.
+
+- **Jeronimo Velasquez:**
+  - *What did you do last week?* I finish with de "Diet Requierement", I didnt work with the front, only with what i needed, also link the project with the openAI API, its working, but need more many things, I worked with Daniel.
+  - *What are you going to do this week?* Doing that, i realize that i have small problems with the model, i will fix it, and start working merging the frontend, and finishing the rest of requierements.
+  - *Are there any obstacles in the way?* Will be a long work.
 
 ### Retrospective Report:
 **Retrospective Meeting Report:**
