@@ -13,7 +13,8 @@
 
 # 2. Repository
 - Link: https://github.com/MartinBetancu
-
+![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/717aeeac-dc88-4736-af98-2aa909dcfd1b)
+r/PocketGymbro-Project
 
 ## 3. Project management
 - **LINK:** https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
