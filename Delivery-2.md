@@ -2,21 +2,19 @@
 # 1. Architecture & Data:
 
 ## 1.1. Deployment Diagram
- ![WhatsApp Image 2024-03-19 at 11 30 39 PM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/c8d20a68-1f26-4a9f-9ea9-e054b3a2335e)
+ 
+![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/0ddf5268-10c3-444e-9ebb-0e4f5110776b)
+
 ## 1.2. Component Diagram
-![WhatsApp Image 2024-03-19 at 9 50 34 PM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/09bd0ff6-325b-4e4a-a8ce-48db6e70be4a)
+![img1](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/d0abfb54-4007-4764-a7d4-819c850df5ae)
 
 ## 1.3. Data Model
-![WhatsApp Image 2024-03-20 at 9 00 26 AM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/466e7b67-811c-4c62-a60d-337ac2fc2b71)
+![img3](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/cfedc4a4-98f3-4cd4-8fee-ffaffb6c6235)
 
-# 2. Mockups
-![Imagen de WhatsApp 2024-03-22 a las 13 06 38_52694ba5](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/60c698ef-4b9a-4c70-81a6-e4e28cfab73e)
+# 2. Repository
+- Link: https://github.com/MartinBetancu
+![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/717aeeac-dc88-4736-af98-2aa909dcfd1b)
+r/PocketGymbro-Project
 
-
-# 3. Repository
-- Link: https://github.com/MartinBetancur/PocketGymbro-Project
-# 4. Video
-- Link: https://www.youtube.com/watch?v=nHThEBgUjAS
-
-## 5. Project management
+## 3. Project management
 - **LINK:** https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
