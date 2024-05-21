@@ -20,7 +20,10 @@ Your personal trainer in your pocket
 
 # 3. Retrospective
 What Went Well:
-
+Front-end improvement
+Login error fixes
+IA integration development
+Page Organization
 
 Areas for Improvement:
 
