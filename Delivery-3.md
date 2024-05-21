@@ -11,3 +11,9 @@
 
 ## 1.3. Data Model
 ![WhatsApp Image 2024-03-20 at 9 00 26 AM](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/466e7b67-811c-4c62-a60d-337ac2fc2b71)
+# 2. Corporative image
+
+## 2.1 logo
+![WhatsApp Image 2024-05-21 at 17 14 21_bd364516](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/7c31d361-e3db-41b5-898d-7e7b00576a7a)
+# 2.2 Slogan
+Your personal trainer in your pocket
