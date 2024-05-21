@@ -17,3 +17,10 @@
 ![WhatsApp Image 2024-05-21 at 17 14 21_bd364516](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/7c31d361-e3db-41b5-898d-7e7b00576a7a)
 ## 2.2 Slogan
 Your personal trainer in your pocket
+
+# 3. Retrospective
+What Went Well:
+
+
+Areas for Improvement:
+
