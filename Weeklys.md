@@ -446,7 +446,7 @@ No.
 
 
 
-##Week 13:
+## Week 13:
 **Weekly Meeting Report:**
 
 -**Daniel Jaramillo:**
@@ -506,15 +506,15 @@ I will help my colleagues with the development of different requirements and sta
 There are several issues to review.
 
 ### Retrospective Report:
-** Retrospective Meeting Report: **
+**Retrospective Meeting Report:**
 
--* What should we continue to do (best practices)? *
+-*What should we continue to do (best practices)?*
 
 Communication.
--* What should we start doing (process improvements)? *
+-*What should we start doing (process improvements)?*
 
 Start developments earlier.
--* What should we stop doing (process problems and bottlenecks)? *
+-*What should we stop doing (process problems and bottlenecks)?*
 
 Lack of organization.
 
