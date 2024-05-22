@@ -41,7 +41,7 @@
 | Users report difficulty in finding specific exercises.             | Add a search function with filters to easily find specific exercises.                          | Yes                                  |
 | Users want to have notifications about their workout.              | Provide options to customize notification settings and frequency.                              | No                                   |
 | Users want to save their favorite exercises for quick access.      | Add a feature to bookmark or save favorite exercises.                                           | No                                   |
-| Users have trouble understanding the icons used in the app.        | Add text labels or tooltips to explain the purpose of each icon.                                | Yes                                  |
+| Users have trouble understanding the icons used in the app.        | Add text labels or tooltips to explain the purpose of each icon.                                | No                                  |
 | Users want to share their workout progress on social media.        | Integrate social media sharing options for workout summaries and achievements.                  | No                                   |
 | Users would like to have a timer for exercises with intervals.     | Implement an interval timer feature within the exercise routines.                               | Yes                                  |
 | Users find the app’s default language setting difficult to change. | Make the language setting more accessible and easy to change from the settings menu.            | No                                   |
