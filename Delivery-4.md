@@ -32,6 +32,20 @@
 -  ![image](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/2bdfe07d-1f95-4478-82ad-c4e7069e637a)
 
 ## 4. Usability analysis
+| Comment / Observation                                                  | Possible Improvement Action                                                                      | Improvement Implementation (Yes / No) |
+|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|--------------------------------------|
+| Users find it hard to locate the "Log Out" button.                     | Place the "Log Out" button in a more prominent and easily accessible location.                   | Yes                                  |
+| Users report difficulty in finding specific exercises.                 | Add a search function with filters to easily find specific exercises.                            | Yes                                  |
+| Users find the app notifications too frequent and intrusive.           | Provide options to customize notification settings and frequency.                                | No                                   |
+| Users want to save their favorite exercises for quick access.          | Add a feature to bookmark or save favorite exercises.                                            | No                                   |
+| Users are unsure how to contact customer support.                      | Include a clearly visible "Help" or "Contact Support" button within the app.                      | Yes                                  |
+| Users have trouble understanding the icons used in the app.            | Add text labels or tooltips to explain the purpose of each icon.                                 | Yes                                  |
+| Users want to share their workout progress on social media.            | Integrate social media sharing options for workout summaries and achievements.                   | No                                   |
+| Users would like to have a timer for exercises with intervals.         | Implement an interval timer feature within the exercise routines.                                 | Yes                                  |
+| Users find the app’s default language setting difficult to change.     | Make the language setting more accessible and easy to change from the settings menu.             | No                                   |
+| Users want quick tips on proper form for exercises.                    | Provide quick tip pop-ups or short videos on proper form when selecting an exercise.             | Yes                                  |
+| Users find it difficult to track their calorie intake.                 | Simplify the interface for logging and tracking daily calorie intake.                            | No                                   |
+
 ## 5. Future work
 In the proposed solution, there are several additional functionalities that could be included in future updates to enhance the user experience and provide more comprehensive support for users' fitness and wellness journeys. These potential enhancements are listed below:
 
