@@ -24,6 +24,8 @@
 | FR20- Diet assignation | When a user is looking to start a new diet, the chatbot can assist by providing personalized dietary recommendations. This includes suggesting appropriate meal plans based on the user's goals (such as weight loss, muscle gain, or maintenance), daily caloric intake, and specific nutritional needs. The chatbot can also offer guidance on portion sizes, meal timing, and tips for healthy eating habits to ensure the user adheres to their dietary plan effectively | Yes               |
 
 ## 2. Infographic
+![Pocket Gymbro](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/3406445d-623b-4164-8064-f5905c5325f7)
+
 ## 3. System design
 - ### 3.1. Deployment View
 - ![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/881d4538-d027-48ae-9a18-badf0779aebd)
