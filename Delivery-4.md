@@ -21,7 +21,7 @@
 | FR17- Injury-Safe Routine Assignment    | When a user has sustained an injury, the chatbot can provide customized exercise routines that accommodate their condition. This includes identifying exercises that avoid further strain on the injured area, recommending suitable modifications, and ensuring the user maintains a safe and effective workout. The chatbot will also offer tips on recovery and monitor progress to adapt the routine as the injury heals, helping the user to stay active while promoting a safe recovery. | N              |
 | FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | N        |
 | FR19- Process supervision (Injuries) | The user's recovery is monitored if they have suffered injuries. | y |
-| FR20- Process supervision (Diet) | The diet is monitored to track the progress. | y               |
+| FR20- Diet assignation | When a user is looking to start a new diet, the chatbot can assist by providing personalized dietary recommendations. This includes suggesting appropriate meal plans based on the user's goals (such as weight loss, muscle gain, or maintenance), daily caloric intake, and specific nutritional needs. The chatbot can also offer guidance on portion sizes, meal timing, and tips for healthy eating habits to ensure the user adheres to their dietary plan effectively | y               |
 
 ## 2. Infographic
 ## 3. System design
