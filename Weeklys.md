@@ -374,3 +374,67 @@
 
 - *What should we stop doing (process problems and bottlenecks)?*
   - Avoid when we must talk each other.
+
+
+
+
+##Week 12:
+**Weekly Meeting Report:**
+
+-**Daniel Jaramillo:**
+-*What did you do last week?*
+I continued working on the chatbots we were missing so that users could access various actions such as diet, exercise, and injury treatment. I worked with Jerónimo.
+
+-*What are you going to do this week?*
+I will continue testing the chatbots to check their usability and also help Jacobo with the Schedule routine.
+
+-*Are there any obstacles in the way?*
+Time.
+
+-**Jacobo Rodriguez:**
+
+-*What did you do last week?*
+I started working on the time allocation for the users' routines.
+
+-*What are you going to do this week?*
+I will finish developing the time allocation feature and start working on the Schedule routine for users within the app.
+
+-*Are there any obstacles in the way?*
+Time.
+
+-**Juanmartin Betancur:
+-*What did you do last week?*
+I integrated the front end with the back end of the developed chatbots.
+
+-*What are you going to do this week?*
+Merge the front end with the back end.
+
+-*Are there any obstacles in the way?*
+No.
+
+-**Jeronimo Velasquez:**
+-*What did you do last week?*
+I finished with the "Diet" chatbot. I didn't work on the front end, only on what I needed. I also linked the project with the OpenAI API; it's working but needs many more improvements. I worked with Daniel.
+
+I finished the various chatbots with Daniel and started developing the user-specific diet assignment as well as optimizing the interaction with the chatbot and the prompt used to instruct each one.
+
+-*What are you going to do this week?*
+I will focus on completing the other requirements, especially the macros calculator.
+
+-*Are there any obstacles in the way?*
+No.
+### Retrospective Report:
+**Retrospective Meeting Report:**
+
+-*What should we continue to do (best practices)?*
+
+-Organize our time well.
+-*What should we start doing (process improvements)?*
+
+-Divide the work better.
+-*What should we stop doing (process problems and bottlenecks)?*
+
+-The differences in working times that each person has.
+
+
+
