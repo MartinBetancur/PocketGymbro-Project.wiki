@@ -378,7 +378,11 @@
 
 
 
-##Week 12:
+
+
+
+
+## Week 12:
 **Weekly Meeting Report:**
 
 -**Daniel Jaramillo:**
