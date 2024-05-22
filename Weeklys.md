@@ -407,14 +407,13 @@ Time.
 I integrated the front end with the back end of the developed chatbots.
 
 -*What are you going to do this week?*
-Merge the front end with the back end.
+Merge the front end with the back end in the other requirements to have all integrated.
 
 -*Are there any obstacles in the way?*
 No.
 
 -**Jeronimo Velasquez:**
 -*What did you do last week?*
-I finished with the "Diet" chatbot. I didn't work on the front end, only on what I needed. I also linked the project with the OpenAI API; it's working but needs many more improvements. I worked with Daniel.
 
 I finished the various chatbots with Daniel and started developing the user-specific diet assignment as well as optimizing the interaction with the chatbot and the prompt used to instruct each one.
 
