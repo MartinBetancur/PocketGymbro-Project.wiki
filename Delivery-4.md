@@ -8,7 +8,7 @@
 | FR04- Medical conditions | It allows the user to indicate if they have or suffer from a physical condition. | y |
 | FR05- Sport personalization | It allows the user to set the sport they practice or their favorite sport. | y |
 | FR06- Macros Calculator | It allows the user to obtain their macros.  | y                  |
-| FR07- Chat bot         | It allows the user to interact with OpenAI. | y                  |
+| FR07- Routine assignation         |If user is initiating a routine the chat bot can help the person with a clear guide about what type of exercise they can do , how much series and reps will be the optimal and also the correct technic | y                  |
 | FR08- Time assignation routine | It allows routines to have a specific time. | y             |
 | FR09- Muscular group priority | It allows the user to define the muscle group they want to work on. | y |
 | FR10- Workouts schedule | It allows the user to have a weekly training routine. | y          |
