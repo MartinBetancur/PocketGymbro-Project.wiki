@@ -441,3 +441,81 @@ No.
 
 
 
+
+
+
+
+
+##Week 13:
+**Weekly Meeting Report:**
+
+-**Daniel Jaramillo:**
+
+-*What did you do last week?*
+
+I started working with Jacobo on the development of the Schedule for each of the application users.
+
+-*What are you going to do this week?*
+
+I will start with the development of Goals settings.
+
+-*Are there any obstacles in the way?*
+
+No.
+
+-**Jacobo Rodriguez:**
+
+-*What did you do last week?*
+
+Daniel and I developed the Schedule routine.
+
+-*What are you going to do this week?*
+
+I will develop the exercise history so that users have access to the exercises performed during their routine.
+
+-*Are there any obstacles in the way?*
+
+No.
+
+-**Juanmartin Betancur:**
+
+-*What did you do last week?*
+
+I started the development of the front end and its integration with the requirements that my colleagues are developing.
+
+-*What are you going to do this week?*
+
+I will continue with the development of the front end.
+
+-*Are there any obstacles in the way?*
+
+Time.
+
+-**Jeronimo Velasquez:**
+
+-*What did you do last week?*
+
+I completed the development of the macros calculator requirement and fixed some errors that appeared in some requirements.
+
+-*What are you going to do this week?*
+
+I will help my colleagues with the development of different requirements and start with the Injury-Safe Routine Assignment requirement, as well as fixing some spelling and connection errors.
+
+-*Are there any obstacles in the way?*
+
+There are several issues to review.
+
+### Retrospective Report:
+**Retrospective Meeting Report:**
+
+-*What should we continue to do (best practices)?*
+
+Communication.
+-*What should we start doing (process improvements)?*
+
+Start developments earlier.
+-*What should we stop doing (process problems and bottlenecks)?*
+
+Lack of organization.
+
+
