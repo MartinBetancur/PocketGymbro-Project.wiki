@@ -36,7 +36,7 @@
 |-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|--------------------------------------|
 | Users find it hard to locate the "Log Out" button.                     | Place the "Log Out" button in a more prominent and easily accessible location.                   | Yes                                  |
 | Users report difficulty in finding specific exercises.                 | Add a search function with filters to easily find specific exercises.                            | Yes                                  |
-| Users find the app notifications too frequent and intrusive.           | Provide options to customize notification settings and frequency.                                | No                                   |
+| Users want to have notifications about their workout           | Provide options to customize notification                               | No                                   |
 | Users want to save their favorite exercises for quick access.          | Add a feature to bookmark or save favorite exercises.                                            | No                                   |
 | Users are unsure how to contact customer support.                      | Include a clearly visible "Help" or "Contact Support" button within the app.                      | Yes                                  |
 | Users have trouble understanding the icons used in the app.            | Add text labels or tooltips to explain the purpose of each icon.                                 | Yes                                  |
