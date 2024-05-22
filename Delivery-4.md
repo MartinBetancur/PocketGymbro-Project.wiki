@@ -13,13 +13,13 @@
 | FR09- Muscular group priority | It allows the user to define the muscle group they want to work on. | y |
 | FR10- Workouts schedule | It allows the user to have a weekly training routine. | y          |
 | FR11- Personalization of workout equipment | It allows the user to define the equipment they have for training. | y |
-| FR12- Notifications    | It reminds the user that they should train among other things. | n      |
-| FR13- Share results    | It allows the user to send images of their progress. | n            |
+| FR12- Notifications    | It reminds the user that they should train among other things. | N      |
+| FR13- Share results    | It allows the user to send images of their progress. | N            |
 | FR14- Exercise history | It allows the user to view the routines they have done. | y           |
 | FR15- Exercise technique | It shows the user the technique for performing exercises. | y         |
 | FR16- Process history  | The user can view the photos they have uploaded throughout their process. | y |
-| FR17- Share routine    | It allows the user to share the routines they do. | n               |
-| FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | n         |
+| FR17- Share routine    | It allows the user to share the routines they do. | N              |
+| FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | N        |
 | FR19- Process supervision (Injuries) | The user's recovery is monitored if they have suffered injuries. | y |
 | FR20- Process supervision (Diet) | The diet is monitored to track the progress. | y               |
 
