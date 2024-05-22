@@ -12,19 +12,19 @@
 ## 5. Future work
 In the proposed solution, there are several additional functionalities that could be included in future updates to enhance the user experience and provide more comprehensive support for users' fitness and wellness journeys. These potential enhancements are listed below:
 
-1. Implementation of Notifications: 
+1. **Implementation of Notifications:** 
 In future iterations, implementing a notification system will be a priority. This feature will include reminders for workouts, diet adherence, water intake, and sleep tracking. Notifications can be tailored to user preferences and schedules, ensuring that users stay on track with their fitness and wellness goals.
 
-2. Sharing Workout Routines: 
+2. **Sharing Workout Routines:** 
 Enabling users to share their workout routines with friends, family, or the wider community will foster a sense of camaraderie and motivation. This functionality will allow users to share custom routines they have found effective, participate in group challenges, and support each other in achieving their fitness goals.
 
-3. Enhanced Exercise Demonstrations: 
+3. **Enhanced Exercise Demonstrations:** 
 Providing high-quality video demonstrations and possibly incorporating augmented reality (AR) to guide users through exercises can ensure proper form and technique. This will reduce the risk of injury and improve workout effectiveness.
 
-4. Advanced Progress Tracking and Analytics: 
+4. **Advanced Progress Tracking and Analytics:** 
 Future updates will focus on enhancing progress tracking with more detailed analytics. This could include visual representations of user progress over time, comparative analysis with set goals, and insights derived from user data to provide personalized feedback and recommendations.
 
-5. Mobile Application Development: 
+5. **Mobile Application Development:** 
 Considering the development of a dedicated mobile application in the future will significantly improve accessibility and convenience for users. A mobile app will allow users to access all features on the go, providing a seamless and integrated experience across different devices.
 
 ## 6. Repository
