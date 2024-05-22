@@ -2,21 +2,21 @@
 ## 1. Project Requierements
 | Requirement Identifier | Requirement                                  | Developed (Yes/No) |
 |------------------------|----------------------------------------------|--------------------|
-| FR01- Register         | It allows the user to register.              | y                  |
-| FR02- Login            | It allows the user to log in.                | y                  |
-| FR03- User characteristics | It allows the user to set their characteristics. | y           |
-| FR04- Medical conditions | It allows the user to indicate if they have or suffer from a physical condition. | y |
-| FR05- Sport personalization | It allows the user to set the sport they practice or their favorite sport. | y |
-| FR06- Macros Calculator | It allows the user to obtain their macros.  | y                  |
-| FR07- Routine assignation         |If user is initiating a routine the chat bot can help the person with a clear guide about what type of exercise they can do , how much series and reps will be the optimal and also the correct technic | y                  |
-| FR08- Time assignation routine | It allows routines to have a specific time. | y             |
-| FR09- Muscular group priority | It allows the user to define the muscle group they want to work on. | y |
-| FR10- Workouts schedule | It allows the user to have a weekly training routine. | y          |
-| FR11- Personalization of workout equipment | It allows the user to define the equipment they have for training. | y |
-| FR12- Notifications    | It reminds the user that they should train among other things. | N      |
-| FR13- Share results    | It allows the user to send images of their progress. | N            |
-| FR14- Exercise history | It allows the user to view the routines they have done. | y           |
-| FR15- Exercise technique | It shows the user the technique for performing exercises. | y         |
+| FR01- Register         | It allows the user to register.              | yes                  |
+| FR02- Login            | It allows the user to log in.                | yes                  |
+| FR03- User characteristics | It allows the user to set their characteristics. | yes           |
+| FR04- Medical conditions | It allows the user to indicate if they have or suffer from a physical condition. | yes |
+| FR05- Sport personalization | It allows the user to set the sport they practice or their favorite sport. | yes |
+| FR06- Macros Calculator | It allows the user to obtain their macros.  | yes                  |
+| FR07- Routine assignation         |If user is initiating a routine the chat bot can help the person with a clear guide about what type of exercise they can do , how much series and reps will be the optimal and also the correct technic | yes                  |
+| FR08- Time assignation routine | It allows routines to have a specific time. | yes             |
+| FR09- Muscular group priority | It allows the user to define the muscle group they want to work on. | yes |
+| FR10- Workouts schedule | It allows the user to have a weekly training routine. | yes          |
+| FR11- Personalization of workout equipment | It allows the user to define the equipment they have for training. | yes |
+| FR12- Notifications    | It reminds the user that they should train among other things. | No      |
+| FR13- Share results    | It allows the user to send images of their progress. | No            |
+| FR14- Exercise history | It allows the user to view the routines they have done. | yes           |
+| FR15- Exercise technique | It shows the user the technique for performing exercises. | no         |
 | FR16- Goal Setting  | Allow users to set specific fitness goals, such as weight loss, muscle gain, or endurance improvement. The chatbot will provide tailored routines and dietary plans to help users achieve these goals and track their progress | y |
 | FR17- Injury-Safe Routine Assignment    | When a user has sustained an injury, the chatbot can provide customized exercise routines that accommodate their condition. This includes identifying exercises that avoid further strain on the injured area, recommending suitable modifications, and ensuring the user maintains a safe and effective workout. The chatbot will also offer tips on recovery and monitor progress to adapt the routine as the injury heals, helping the user to stay active while promoting a safe recovery. | N              |
 | FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | N        |
