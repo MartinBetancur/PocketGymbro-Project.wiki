@@ -1,5 +1,28 @@
 # Delivery 4
 ## 1. Project Requierements
+| Requirement Identifier | Requirement                                  | Developed (Yes/No) |
+|------------------------|----------------------------------------------|--------------------|
+| FR01- Register         | It allows the user to register.              | y                  |
+| FR02- Login            | It allows the user to log in.                | y                  |
+| FR03- User characteristics | It allows the user to set their characteristics. | y           |
+| FR04- Medical conditions | It allows the user to indicate if they have or suffer from a physical condition. | y |
+| FR05- Sport personalization | It allows the user to set the sport they practice or their favorite sport. | y |
+| FR06- Macros Calculator | It allows the user to obtain their macros.  | y                  |
+| FR07- Chat bot         | It allows the user to interact with OpenAI. | y                  |
+| FR08- Time assignation routine | It allows routines to have a specific time. | y             |
+| FR09- Muscular group priority | It allows the user to define the muscle group they want to work on. | y |
+| FR10- Workouts schedule | It allows the user to have a weekly training routine. | y          |
+| FR11- Personalization of workout equipment | It allows the user to define the equipment they have for training. | y |
+| FR12- Notifications    | It reminds the user that they should train among other things. | n      |
+| FR13- Share results    | It allows the user to send images of their progress. | n            |
+| FR14- Exercise history | It allows the user to view the routines they have done. | y           |
+| FR15- Exercise technique | It shows the user the technique for performing exercises. | y         |
+| FR16- Process history  | The user can view the photos they have uploaded throughout their process. | y |
+| FR17- Share routine    | It allows the user to share the routines they do. | n               |
+| FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | n         |
+| FR19- Process supervision (Injuries) | The user's recovery is monitored if they have suffered injuries. | y |
+| FR20- Process supervision (Diet) | The diet is monitored to track the progress. | y               |
+
 ## 2. Infographic
 ## 3. System design
 - ### 3.1. Deployment View
