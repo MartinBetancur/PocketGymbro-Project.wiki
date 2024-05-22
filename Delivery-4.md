@@ -25,6 +25,7 @@
 
 ## 2. Infographic
 ![Pocket Gymbro](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/3406445d-623b-4164-8064-f5905c5325f7)
+<img src="https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/3406445d-623b-4164-8064-f5905c5325f7" alt="1920" width="600">
 
 ## 3. System design
 - ### 3.1. Deployment View
