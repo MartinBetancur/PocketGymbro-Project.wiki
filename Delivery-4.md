@@ -17,7 +17,7 @@
 | FR13- Share results    | It allows the user to send images of their progress. | N            |
 | FR14- Exercise history | It allows the user to view the routines they have done. | y           |
 | FR15- Exercise technique | It shows the user the technique for performing exercises. | y         |
-| FR16- Process history  | The user can view the photos they have uploaded throughout their process. | y |
+| FR16- Goal Setting  | Allow users to set specific fitness goals, such as weight loss, muscle gain, or endurance improvement. The chatbot will provide tailored routines and dietary plans to help users achieve these goals and track their progress | y |
 | FR17- Share routine    | It allows the user to share the routines they do. | N              |
 | FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | N        |
 | FR19- Process supervision (Injuries) | The user's recovery is monitored if they have suffered injuries. | y |
