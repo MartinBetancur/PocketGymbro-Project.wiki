@@ -18,7 +18,7 @@
 | FR14- Exercise history | It allows the user to view the routines they have done. | y           |
 | FR15- Exercise technique | It shows the user the technique for performing exercises. | y         |
 | FR16- Goal Setting  | Allow users to set specific fitness goals, such as weight loss, muscle gain, or endurance improvement. The chatbot will provide tailored routines and dietary plans to help users achieve these goals and track their progress | y |
-| FR17- Share routine    | It allows the user to share the routines they do. | N              |
+| FR17- Injury-Safe Routine Assignment    | When a user has sustained an injury, the chatbot can provide customized exercise routines that accommodate their condition. This includes identifying exercises that avoid further strain on the injured area, recommending suitable modifications, and ensuring the user maintains a safe and effective workout. The chatbot will also offer tips on recovery and monitor progress to adapt the routine as the injury heals, helping the user to stay active while promoting a safe recovery. | N              |
 | FR18- Routine Evaluation | It allows the user to evaluate the routines they have done. | N        |
 | FR19- Process supervision (Injuries) | The user's recovery is monitored if they have suffered injuries. | y |
 | FR20- Process supervision (Diet) | The diet is monitored to track the progress. | y               |
