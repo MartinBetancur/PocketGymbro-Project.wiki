@@ -72,6 +72,7 @@ Considering the development of a dedicated mobile application in the future will
 ## 6. Repository
 https://github.com/MartinBetancur/PocketGymbro-Project
 ## 7. Video
+Link: https://youtu.be/T-ut4rUotuw
 ## 8. Project Management
 - ### Backlog
 https://github.com/users/MartinBetancur/projects/4
