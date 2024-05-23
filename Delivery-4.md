@@ -73,6 +73,7 @@ Considering the development of a dedicated mobile application in the future will
 - ### Backlog
 https://github.com/users/MartinBetancur/projects/4
 - ### Weekly Meetings
+https://github.com/MartinBetancur/PocketGymbro-Project/wiki/Weeklys
 - ### Retrospective
 What Went Well:
 
