@@ -68,6 +68,7 @@ Future updates will focus on enhancing progress tracking with more detailed anal
 Considering the development of a dedicated mobile application in the future will significantly improve accessibility and convenience for users. A mobile app will allow users to access all features on the go, providing a seamless and integrated experience across different devices.
 
 ## 6. Repository
+https://github.com/MartinBetancur/PocketGymbro-Project
 ## 7. Video
 ## 8. Project Management
 - ### Backlog
