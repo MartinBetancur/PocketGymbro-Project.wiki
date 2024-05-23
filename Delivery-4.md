@@ -29,10 +29,12 @@
 
 ## 3. System design
 - ### 3.1. Deployment View
-- ![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/881d4538-d027-48ae-9a18-badf0779aebd)
+ ![img2](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/881d4538-d027-48ae-9a18-badf0779aebd)
 - ### 3.2. Implementation View
+![WhatsApp Image 2024-05-20 at 17 23 14_d633e99a](https://github.com/MartinBetancur/PocketGymbro-Project/assets/110855576/6d2260b9-dff8-40fc-b307-3030da67c277)
+
 - ### 3.3. Data Model
--  ![image](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/2bdfe07d-1f95-4478-82ad-c4e7069e637a)
+  ![image](https://github.com/MartinBetancur/PocketGymbro-Project/assets/112513323/2bdfe07d-1f95-4478-82ad-c4e7069e637a)
 
 ## 4. Usability analysis
 | Comment / Observation                                              | Possible Improvement Action                                                                    | Improvement Implementation (Yes / No) |
